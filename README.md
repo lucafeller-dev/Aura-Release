@@ -19,6 +19,7 @@ I originally made this application for myself and my friends, but it could help 
 - **Reorder cards**: Drag & Drop any card on top of another to move it.
 - **Resize & Adapt**: Aura is fully responsive. Resize it into a vertical sidebar, a horizontal bar, or a compact square—it adapts instantly. ([See vertical layout example](assets/vertical-layout.png))
 - **Context menu**: Right-click on any game card to open its menu.
+- **Linked Apps**: Right-click any game card to open the context menu and link companion software (like Virtual Desktop for VR or sim-racing tools) to launch automatically alongside your game.
 
 ## 🎮 Platform Support
 The app supports:
@@ -30,7 +31,6 @@ The app supports:
 
 ## 🔮 Next steps & Roadmap
 - [ ] Game folders support
-- [ ] Launching dedicated software for specific games (e.g., Virtual Desktop for VR, peripheral apps for simulators, etc.)
 - [ ] Built-in search bar
 - [ ] Automatic sorting
 - [ ] Quick access to a game's clips folder (for those of us who clip... way too much)
