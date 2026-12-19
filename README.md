@@ -3,7 +3,7 @@
 ![GitHub Downloads](https://img.shields.io/github/downloads/lucafeller-dev/Aura-Release/total?style=for-the-badge&logo=github&color=24292e)
 ![Latest Release Downloads](https://img.shields.io/github/downloads/lucafeller-dev/Aura-Release/latest/total?style=for-the-badge&logo=github&color=24292e)
 
-Aura is a lightweight, extremely performance-efficient game and app launcher for Windows. Just drag & drop your shortcuts onto Aura and you're good to go — zero bloat, near-zero RAM usage."
+Aura is a lightweight, extremely performance-efficient game and app launcher. Just drag & drop your shortcuts and you're good to go — zero bloat, near-zero RAM usage.
 
 I made Aura because... well, desktop icons look cluttery, and we like it clean. The next option would have been the Start Menu, but... it sucks. And no, opening a dedicated launcher/store for every single game isn't an option either. So, I built Aura.
 
