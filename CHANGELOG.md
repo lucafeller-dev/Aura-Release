@@ -1,3 +1,17 @@
+# [1.2.0]
+## ✨ New Features
+- **Quick Close Button:** Added a new `X` button as a quick alternative to `ESC`.
+
+## 🎨 UI & Visuals
+- **Cleaner, Bigger Icons:** Redesigned cards into larger, sharper icons for a cleaner look.
+- **No More Gray Backgrounds:** Removed the gray background behind non-square icons so everything blends seamlessly.
+
+## 🎞️ Animations
+- **Startup Glow:** Added a sleek animated neon border when the app opens.
+- **Card Animation:** Each card now plays a smooth animation when you launch the app.
+- **Context Menu:** Added a new opening animation for the right-click menu.
+- **Card Removal:** Deleting a card now features a smooth exit animation.
+
 # [1.0.5]
 ## General
 - Added support for .lnk (shortcut) files
