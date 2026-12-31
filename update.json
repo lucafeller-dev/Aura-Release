@@ -1,10 +1,10 @@
 {
-  "version": "1.2.0",
-  "notes": "Changelog for Aura v1.2.0",
+  "version": "1.1.0",
+  "notes": "Changelog for Aura v1.1.0",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRL3JCbDR3M3BVVXZnU2ZZM2Zwb0hubTY1MnpFczFOWk5jTjk2TFpDMmRCZ1lqTjJmTlZLa1E2b0hwaG5DQXpwUXRNMm5zUUI4UHdpREszOVVuNVl4SnIxRUpiWUNYMVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3MzY4CWZpbGU6QXVyYV8xLjIuMF94NjQtc2V0dXAuZXhlCjhRSitlaGsyWXdZOU53V0U5UmlucGNDSUhqMEtBMlNQdXZxQUR4SEl6U1F0R3FkTmMrZFZOcDIrMTljZ2RZZS9jSkJLSlNaTEZwVXRVbXNKWklwdkJnPT0K",
-      "url": "https://github.com/lucafeller-dev/Aura-Release/releases/download/v1.2.0/Aura_1.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRL3JCbDR3M3BVVWlTenZtaTJndEM4NkplTmtwQnJDUjhJdnRFYXRTMmpHQmlMZ2VYcm9YY3YxOE5SSW9oYkpUK2tUd0N2YVlBMzg3M1lUeVJQNXVianVSdCtOODVHVHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3NTA3MTI5CWZpbGU6QXVyYV8xLjEuMF94NjQtc2V0dXAuZXhlCkdwMWhBMmh1dm44VnZpNkJ5NWRxaUlKRlRIYy9ZbkNoWVJrUFdjRUdDSXRFNUZCQlJ5M2VTZ3lKbjN3UzY4RGNRWmVjRjZUSG14ejg4OWs2azJaa0RnPT0K",
+      "url": "https://github.com/lucafeller-dev/Aura-Release/releases/download/v1.1.0/Aura_1.1.0_x64-setup.exe"
     }
   }
 }
